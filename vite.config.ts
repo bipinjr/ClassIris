@@ -5,6 +5,13 @@ import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // Pre-bundle everything up front: lazy discovery re-optimized mid-session and loaded two React copies.
+  optimizeDeps: {
+    include: [
+      'react', 'react-dom', 'react-dom/client', 'react/jsx-dev-runtime', 'react-router-dom',
+      '@supabase/supabase-js', '@base-ui/react/button', 'class-variance-authority', 'cn', 'lucide-react',
+    ],
+  },
   resolve: {
     alias: { '@': path.resolve(import.meta.dirname, './src') },
   },
