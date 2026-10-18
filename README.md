@@ -1,4 +1,4 @@
-# SnapAttend — Code
+# ClassIris — Code
 
 Empty on purpose. Claude Code builds the application here.
 
